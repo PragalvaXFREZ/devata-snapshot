@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.5.0",
-  "generatedAt": "2026-11-29T16:00:02Z",
+  "generatedAt": "2026-11-29T18:00:19Z",
   "generator": {
     "name": "devata-snapshot-publisher",
     "version": "0.5.0",
@@ -42,7 +42,7 @@
       "status": "Ready",
       "vcpu": 4,
       "memoryGiB": 7.6,
-      "ageDays": 135
+      "ageDays": 136
     },
     {
       "id": "worker-1",
@@ -105,7 +105,7 @@
     {
       "name": "cloudflare-tunnel",
       "synced": true,
-      "healthy": true,
+      "healthy": false,
       "tier": "platform"
     },
     {
@@ -134,7 +134,7 @@
     {
       "name": "hubble-traffic-stream",
       "synced": true,
-      "healthy": true,
+      "healthy": false,
       "tier": "workload"
     },
     {
@@ -220,7 +220,7 @@
     "deployments": 37,
     "daemonsets": 11,
     "statefulsets": 5,
-    "pods": 98
+    "pods": 99
   },
   "traffic": {
     "source": "hubble",
@@ -228,104 +228,129 @@
     "sampleIntervalMinutes": 15,
     "samples": [
       {
-        "timestamp": "2026-11-29T11:15:02Z",
-        "flowsPerSecond": 87.387,
-        "dropsPerSecond": 0.311
+        "timestamp": "2026-11-29T12:00:19Z",
+        "flowsPerSecond": 201.341,
+        "dropsPerSecond": 0.028
       },
       {
-        "timestamp": "2026-11-29T11:30:02Z",
-        "flowsPerSecond": 203.331,
-        "dropsPerSecond": 0.7
+        "timestamp": "2026-11-29T12:15:19Z",
+        "flowsPerSecond": 202.131,
+        "dropsPerSecond": 0.083
       },
       {
-        "timestamp": "2026-11-29T11:45:02Z",
-        "flowsPerSecond": 199.31,
-        "dropsPerSecond": 0.103
-      },
-      {
-        "timestamp": "2026-11-29T12:00:02Z",
-        "flowsPerSecond": 197.548,
-        "dropsPerSecond": 0.007
-      },
-      {
-        "timestamp": "2026-11-29T12:15:02Z",
-        "flowsPerSecond": 199.621,
-        "dropsPerSecond": 0.031
-      },
-      {
-        "timestamp": "2026-11-29T12:30:02Z",
-        "flowsPerSecond": 198.086,
+        "timestamp": "2026-11-29T12:30:19Z",
+        "flowsPerSecond": 197.986,
         "dropsPerSecond": 0.034
       },
       {
-        "timestamp": "2026-11-29T12:45:02Z",
-        "flowsPerSecond": 200.248,
+        "timestamp": "2026-11-29T12:45:19Z",
+        "flowsPerSecond": 199.628,
         "dropsPerSecond": 0.021
       },
       {
-        "timestamp": "2026-11-29T13:00:02Z",
-        "flowsPerSecond": 203.414,
-        "dropsPerSecond": 0.366
+        "timestamp": "2026-11-29T13:00:19Z",
+        "flowsPerSecond": 207.431,
+        "dropsPerSecond": 0.383
       },
       {
-        "timestamp": "2026-11-29T13:15:02Z",
-        "flowsPerSecond": 201.769,
+        "timestamp": "2026-11-29T13:15:19Z",
+        "flowsPerSecond": 201.631,
         "dropsPerSecond": 0.038
       },
       {
-        "timestamp": "2026-11-29T13:30:02Z",
-        "flowsPerSecond": 199.117,
-        "dropsPerSecond": 0.324
+        "timestamp": "2026-11-29T13:30:19Z",
+        "flowsPerSecond": 202.455,
+        "dropsPerSecond": 0.321
       },
       {
-        "timestamp": "2026-11-29T13:45:02Z",
-        "flowsPerSecond": 200.679,
+        "timestamp": "2026-11-29T13:45:19Z",
+        "flowsPerSecond": 200.455,
         "dropsPerSecond": 0.114
       },
       {
-        "timestamp": "2026-11-29T14:00:02Z",
-        "flowsPerSecond": 205.1,
-        "dropsPerSecond": 0.183
+        "timestamp": "2026-11-29T14:00:19Z",
+        "flowsPerSecond": 208.576,
+        "dropsPerSecond": 0.203
       },
       {
-        "timestamp": "2026-11-29T14:15:02Z",
-        "flowsPerSecond": 202.269,
+        "timestamp": "2026-11-29T14:15:19Z",
+        "flowsPerSecond": 202.493,
         "dropsPerSecond": 0.014
       },
       {
-        "timestamp": "2026-11-29T14:30:02Z",
-        "flowsPerSecond": 207.672,
-        "dropsPerSecond": 0.086
+        "timestamp": "2026-11-29T14:30:19Z",
+        "flowsPerSecond": 204.872,
+        "dropsPerSecond": 0.059
       },
       {
-        "timestamp": "2026-11-29T14:45:02Z",
-        "flowsPerSecond": 211.038,
-        "dropsPerSecond": 0.438
+        "timestamp": "2026-11-29T14:45:19Z",
+        "flowsPerSecond": 212.176,
+        "dropsPerSecond": 0.479
       },
       {
-        "timestamp": "2026-11-29T15:00:02Z",
-        "flowsPerSecond": 203.176,
-        "dropsPerSecond": 0.055
-      },
-      {
-        "timestamp": "2026-11-29T15:15:02Z",
-        "flowsPerSecond": 201.807,
+        "timestamp": "2026-11-29T15:00:19Z",
+        "flowsPerSecond": 204.41,
         "dropsPerSecond": 0.117
       },
       {
-        "timestamp": "2026-11-29T15:30:02Z",
-        "flowsPerSecond": 202.972,
+        "timestamp": "2026-11-29T15:15:19Z",
+        "flowsPerSecond": 201.048,
+        "dropsPerSecond": 0.117
+      },
+      {
+        "timestamp": "2026-11-29T15:30:19Z",
+        "flowsPerSecond": 205.772,
         "dropsPerSecond": 0.055
       },
       {
-        "timestamp": "2026-11-29T15:45:02Z",
-        "flowsPerSecond": 203.89,
-        "dropsPerSecond": 0.007
+        "timestamp": "2026-11-29T15:45:19Z",
+        "flowsPerSecond": 203.714,
+        "dropsPerSecond": 0.01
       },
       {
-        "timestamp": "2026-11-29T16:00:02Z",
-        "flowsPerSecond": 202.059,
-        "dropsPerSecond": 0
+        "timestamp": "2026-11-29T16:00:19Z",
+        "flowsPerSecond": 205.634,
+        "dropsPerSecond": 0.024
+      },
+      {
+        "timestamp": "2026-11-29T16:15:19Z",
+        "flowsPerSecond": 203.852,
+        "dropsPerSecond": 0.034
+      },
+      {
+        "timestamp": "2026-11-29T16:30:19Z",
+        "flowsPerSecond": 201.507,
+        "dropsPerSecond": 0.021
+      },
+      {
+        "timestamp": "2026-11-29T16:45:19Z",
+        "flowsPerSecond": 204.579,
+        "dropsPerSecond": 0.017
+      },
+      {
+        "timestamp": "2026-11-29T17:00:19Z",
+        "flowsPerSecond": 235.383,
+        "dropsPerSecond": 1.476
+      },
+      {
+        "timestamp": "2026-11-29T17:15:19Z",
+        "flowsPerSecond": 200.397,
+        "dropsPerSecond": 0.107
+      },
+      {
+        "timestamp": "2026-11-29T17:30:19Z",
+        "flowsPerSecond": 195.193,
+        "dropsPerSecond": 0.262
+      },
+      {
+        "timestamp": "2026-11-29T17:45:19Z",
+        "flowsPerSecond": 215.114,
+        "dropsPerSecond": 0.717
+      },
+      {
+        "timestamp": "2026-11-29T18:00:19Z",
+        "flowsPerSecond": 200.01,
+        "dropsPerSecond": 0.272
       }
     ]
   },
