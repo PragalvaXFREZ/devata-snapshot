@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.5.0",
-  "generatedAt": "2026-12-03T14:00:02Z",
+  "generatedAt": "2026-12-03T15:00:02Z",
   "generator": {
     "name": "devata-snapshot-publisher",
     "version": "0.5.0",
@@ -21,14 +21,14 @@
     },
     "loadBalancer": "MetalLB (L2)",
     "gitops": "Argo CD app-of-apps",
-    "remoteAccess": "NetBird",
+    "remoteAccess": "Tailscale",
     "ingress": "none yet; Gateway API planned",
     "secretsManagement": "Sealed Secrets",
     "publicExposure": "none; behind CGNAT, outbound-only"
   },
   "totals": {
     "nodes": 2,
-    "nodesReady": 1,
+    "nodesReady": 2,
     "vcpu": 20,
     "memoryGiB": 14.7,
     "namespaces": 25,
@@ -47,7 +47,7 @@
     {
       "id": "worker-1",
       "role": "worker",
-      "status": "NotReady",
+      "status": "Ready",
       "vcpu": 16,
       "memoryGiB": 7.1,
       "ageDays": 168
@@ -57,12 +57,12 @@
     {
       "name": "hubble-ui",
       "exposure": "lan-only",
-      "status": "unknown"
+      "status": "up"
     },
     {
       "name": "kps-grafana",
       "exposure": "lan-only",
-      "status": "unknown"
+      "status": "up"
     }
   ],
   "storage": {
@@ -99,13 +99,13 @@
     {
       "name": "cilium",
       "synced": true,
-      "healthy": false,
+      "healthy": true,
       "tier": "platform"
     },
     {
       "name": "cloudflare-tunnel",
       "synced": true,
-      "healthy": false,
+      "healthy": true,
       "tier": "platform"
     },
     {
@@ -146,7 +146,7 @@
     {
       "name": "kps",
       "synced": true,
-      "healthy": false,
+      "healthy": true,
       "tier": "platform"
     },
     {
@@ -188,13 +188,13 @@
     {
       "name": "postgres",
       "synced": true,
-      "healthy": false,
+      "healthy": true,
       "tier": "platform"
     },
     {
       "name": "promtail",
       "synced": true,
-      "healthy": false,
+      "healthy": true,
       "tier": "platform"
     },
     {
@@ -220,33 +220,13 @@
     "deployments": 37,
     "daemonsets": 11,
     "statefulsets": 5,
-    "pods": 80
+    "pods": 83
   },
   "traffic": {
     "source": "hubble",
     "windowHours": 6,
     "sampleIntervalMinutes": 15,
     "samples": [
-      {
-        "timestamp": "2026-12-03T08:00:02Z",
-        "flowsPerSecond": 204.331,
-        "dropsPerSecond": 0.021
-      },
-      {
-        "timestamp": "2026-12-03T08:15:02Z",
-        "flowsPerSecond": 206.152,
-        "dropsPerSecond": 0.014
-      },
-      {
-        "timestamp": "2026-12-03T08:30:02Z",
-        "flowsPerSecond": 204.138,
-        "dropsPerSecond": 0.007
-      },
-      {
-        "timestamp": "2026-12-03T08:45:02Z",
-        "flowsPerSecond": 205.603,
-        "dropsPerSecond": 0.01
-      },
       {
         "timestamp": "2026-12-03T09:00:02Z",
         "flowsPerSecond": 203.369,
@@ -351,6 +331,21 @@
         "timestamp": "2026-12-03T14:00:02Z",
         "flowsPerSecond": 192.099,
         "dropsPerSecond": 0.761
+      },
+      {
+        "timestamp": "2026-12-03T14:30:02Z",
+        "flowsPerSecond": 209.228,
+        "dropsPerSecond": 0.059
+      },
+      {
+        "timestamp": "2026-12-03T14:45:02Z",
+        "flowsPerSecond": 208.397,
+        "dropsPerSecond": 0.076
+      },
+      {
+        "timestamp": "2026-12-03T15:00:02Z",
+        "flowsPerSecond": 212.4,
+        "dropsPerSecond": 0.059
       }
     ]
   },
@@ -371,13 +366,13 @@
       "url": "https://artifacthub.io/image/68f1b3c9-94da-43f0-89df-a759a8cff818",
       "from": "artifacthub.io/packages/helm/metallb/metallb"
     },
-    "NetBird": {
-      "url": "https://artifacthub.io/image/0b9dabf5-2790-4e47-9380-e74e5ef2f85d",
-      "from": "artifacthub.io/packages/helm/jaconi/netbird"
-    },
     "Sealed Secrets": {
       "url": "https://artifacthub.io/image/ac4848cf-4c78-4511-945d-06a1aa0ccf5a",
       "from": "artifacthub.io/packages/helm/bitnami/sealed-secrets"
+    },
+    "Tailscale": {
+      "url": "https://artifacthub.io/image/b9613869-c5df-43b0-ab3b-a8442cbb9f3d",
+      "from": "artifacthub.io/packages/helm/kubernetes-homelab-helm-charts/tailscale"
     },
     "argocd": {
       "url": "https://artifacthub.io/image/61f54ab4-0335-40d4-8c56-199a09aafa77",
