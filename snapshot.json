@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.5.0",
-  "generatedAt": "2026-12-07T15:00:04Z",
+  "generatedAt": "2026-12-07T17:00:04Z",
   "generator": {
     "name": "devata-snapshot-publisher",
     "version": "0.5.0",
@@ -33,7 +33,7 @@
     "memoryGiB": 14.7,
     "namespaces": 27,
     "exposedServices": 2,
-    "persistentVolumeClaims": 10
+    "persistentVolumeClaims": 9
   },
   "nodes": [
     {
@@ -42,7 +42,7 @@
       "status": "Ready",
       "vcpu": 4,
       "memoryGiB": 7.6,
-      "ageDays": 143
+      "ageDays": 144
     },
     {
       "id": "worker-1",
@@ -68,8 +68,8 @@
   "storage": {
     "defaultClass": "local-path",
     "replicated": false,
-    "claims": 10,
-    "totalGiB": 38
+    "claims": 9,
+    "totalGiB": 36
   },
   "gpu": {
     "present": true,
@@ -226,53 +226,13 @@
     "deployments": 39,
     "daemonsets": 11,
     "statefulsets": 5,
-    "pods": 96
+    "pods": 97
   },
   "traffic": {
     "source": "hubble",
     "windowHours": 6,
     "sampleIntervalMinutes": 15,
     "samples": [
-      {
-        "timestamp": "2026-12-07T09:00:04Z",
-        "flowsPerSecond": 206.566,
-        "dropsPerSecond": 0.024
-      },
-      {
-        "timestamp": "2026-12-07T09:15:04Z",
-        "flowsPerSecond": 136.723,
-        "dropsPerSecond": 0.26
-      },
-      {
-        "timestamp": "2026-12-07T09:30:04Z",
-        "flowsPerSecond": 203.734,
-        "dropsPerSecond": 0.11
-      },
-      {
-        "timestamp": "2026-12-07T09:45:04Z",
-        "flowsPerSecond": 203.914,
-        "dropsPerSecond": 0.072
-      },
-      {
-        "timestamp": "2026-12-07T10:00:04Z",
-        "flowsPerSecond": 203.352,
-        "dropsPerSecond": 0.003
-      },
-      {
-        "timestamp": "2026-12-07T10:15:04Z",
-        "flowsPerSecond": 203.307,
-        "dropsPerSecond": 0.052
-      },
-      {
-        "timestamp": "2026-12-07T10:30:04Z",
-        "flowsPerSecond": 202.972,
-        "dropsPerSecond": 0.021
-      },
-      {
-        "timestamp": "2026-12-07T10:45:04Z",
-        "flowsPerSecond": 204.679,
-        "dropsPerSecond": 0.003
-      },
       {
         "timestamp": "2026-12-07T11:00:04Z",
         "flowsPerSecond": 203.793,
@@ -357,6 +317,46 @@
         "timestamp": "2026-12-07T15:00:04Z",
         "flowsPerSecond": 204.045,
         "dropsPerSecond": 0.01
+      },
+      {
+        "timestamp": "2026-12-07T15:15:04Z",
+        "flowsPerSecond": 204.603,
+        "dropsPerSecond": 0.031
+      },
+      {
+        "timestamp": "2026-12-07T15:30:04Z",
+        "flowsPerSecond": 204.169,
+        "dropsPerSecond": 0.024
+      },
+      {
+        "timestamp": "2026-12-07T15:45:04Z",
+        "flowsPerSecond": 207.424,
+        "dropsPerSecond": 0.021
+      },
+      {
+        "timestamp": "2026-12-07T16:00:04Z",
+        "flowsPerSecond": 206.235,
+        "dropsPerSecond": 0.01
+      },
+      {
+        "timestamp": "2026-12-07T16:15:04Z",
+        "flowsPerSecond": 205.217,
+        "dropsPerSecond": 0.01
+      },
+      {
+        "timestamp": "2026-12-07T16:30:04Z",
+        "flowsPerSecond": 204.666,
+        "dropsPerSecond": 0.038
+      },
+      {
+        "timestamp": "2026-12-07T16:45:04Z",
+        "flowsPerSecond": 204.628,
+        "dropsPerSecond": 0.021
+      },
+      {
+        "timestamp": "2026-12-07T17:00:04Z",
+        "flowsPerSecond": 204.814,
+        "dropsPerSecond": 0.007
       }
     ]
   },
