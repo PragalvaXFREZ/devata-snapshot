@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.5.0",
-  "generatedAt": "2026-12-11T08:00:02Z",
+  "generatedAt": "2026-12-11T09:00:02Z",
   "generator": {
     "name": "devata-snapshot-publisher",
     "version": "0.5.0",
@@ -28,7 +28,7 @@
   },
   "totals": {
     "nodes": 3,
-    "nodesReady": 2,
+    "nodesReady": 3,
     "vcpu": 28,
     "memoryGiB": 23.4,
     "namespaces": 27,
@@ -47,7 +47,7 @@
     {
       "id": "worker-1",
       "role": "worker",
-      "status": "NotReady",
+      "status": "Ready",
       "vcpu": 8,
       "memoryGiB": 8.7,
       "ageDays": 0
@@ -58,19 +58,19 @@
       "status": "Ready",
       "vcpu": 16,
       "memoryGiB": 7.1,
-      "ageDays": 175
+      "ageDays": 176
     }
   ],
   "services": [
     {
       "name": "hubble-ui",
       "exposure": "lan-only",
-      "status": "unknown"
+      "status": "up"
     },
     {
       "name": "kps-grafana",
       "exposure": "lan-only",
-      "status": "unknown"
+      "status": "up"
     }
   ],
   "storage": {
@@ -107,7 +107,7 @@
     {
       "name": "cilium",
       "synced": true,
-      "healthy": false,
+      "healthy": true,
       "tier": "platform"
     },
     {
@@ -160,7 +160,7 @@
     {
       "name": "kps",
       "synced": true,
-      "healthy": false,
+      "healthy": true,
       "tier": "platform"
     },
     {
@@ -241,26 +241,6 @@
     "windowHours": 6,
     "sampleIntervalMinutes": 15,
     "samples": [
-      {
-        "timestamp": "2026-12-11T02:00:02Z",
-        "flowsPerSecond": 213.855,
-        "dropsPerSecond": 0.034
-      },
-      {
-        "timestamp": "2026-12-11T02:15:02Z",
-        "flowsPerSecond": 221.297,
-        "dropsPerSecond": 0.097
-      },
-      {
-        "timestamp": "2026-12-11T02:30:02Z",
-        "flowsPerSecond": 212.838,
-        "dropsPerSecond": 0.007
-      },
-      {
-        "timestamp": "2026-12-11T02:45:02Z",
-        "flowsPerSecond": 214.103,
-        "dropsPerSecond": 0.024
-      },
       {
         "timestamp": "2026-12-11T03:00:02Z",
         "flowsPerSecond": 215.007,
@@ -365,6 +345,26 @@
         "timestamp": "2026-12-11T08:00:02Z",
         "flowsPerSecond": 214.968,
         "dropsPerSecond": 0.014
+      },
+      {
+        "timestamp": "2026-12-11T08:15:02Z",
+        "flowsPerSecond": 212.552,
+        "dropsPerSecond": 0.038
+      },
+      {
+        "timestamp": "2026-12-11T08:30:02Z",
+        "flowsPerSecond": 214.266,
+        "dropsPerSecond": 0.01
+      },
+      {
+        "timestamp": "2026-12-11T08:45:02Z",
+        "flowsPerSecond": 222.231,
+        "dropsPerSecond": 0.083
+      },
+      {
+        "timestamp": "2026-12-11T09:00:02Z",
+        "flowsPerSecond": 214.931,
+        "dropsPerSecond": 0.01
       }
     ]
   },
