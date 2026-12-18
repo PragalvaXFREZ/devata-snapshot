@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.5.0",
-  "generatedAt": "2026-12-18T13:00:01Z",
+  "generatedAt": "2026-12-18T14:00:01Z",
   "generator": {
     "name": "devata-snapshot-publisher",
     "version": "0.5.0",
@@ -255,26 +255,6 @@
     "sampleIntervalMinutes": 15,
     "samples": [
       {
-        "timestamp": "2026-12-18T07:00:01Z",
-        "flowsPerSecond": 225.876,
-        "dropsPerSecond": 0.021
-      },
-      {
-        "timestamp": "2026-12-18T07:15:01Z",
-        "flowsPerSecond": 230.366,
-        "dropsPerSecond": 0.055
-      },
-      {
-        "timestamp": "2026-12-18T07:30:01Z",
-        "flowsPerSecond": 225.486,
-        "dropsPerSecond": 0.021
-      },
-      {
-        "timestamp": "2026-12-18T07:45:01Z",
-        "flowsPerSecond": 227.438,
-        "dropsPerSecond": 0.028
-      },
-      {
         "timestamp": "2026-12-18T08:00:01Z",
         "flowsPerSecond": 224.959,
         "dropsPerSecond": 0.01
@@ -378,6 +358,26 @@
         "timestamp": "2026-12-18T13:00:01Z",
         "flowsPerSecond": 225.376,
         "dropsPerSecond": 0.021
+      },
+      {
+        "timestamp": "2026-12-18T13:15:01Z",
+        "flowsPerSecond": 226.834,
+        "dropsPerSecond": 0.024
+      },
+      {
+        "timestamp": "2026-12-18T13:30:01Z",
+        "flowsPerSecond": 224.248,
+        "dropsPerSecond": 0.021
+      },
+      {
+        "timestamp": "2026-12-18T13:45:01Z",
+        "flowsPerSecond": 233.403,
+        "dropsPerSecond": 0.072
+      },
+      {
+        "timestamp": "2026-12-18T14:00:01Z",
+        "flowsPerSecond": 226.145,
+        "dropsPerSecond": 0.014
       }
     ]
   },
@@ -403,8 +403,8 @@
       "from": "artifacthub.io/packages/helm/bitnami/sealed-secrets"
     },
     "Tailscale": {
-      "url": "https://artifacthub.io/image/b9613869-c5df-43b0-ab3b-a8442cbb9f3d",
-      "from": "artifacthub.io/packages/helm/kubernetes-homelab-helm-charts/tailscale"
+      "url": "https://artifacthub.io/image/bd20dcea-2ba3-49d6-b6f2-49b221284554",
+      "from": "artifacthub.io/packages/helm/sinextra/tailscale"
     },
     "argocd": {
       "url": "https://artifacthub.io/image/61f54ab4-0335-40d4-8c56-199a09aafa77",
