@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.5.0",
-  "generatedAt": "2026-12-19T11:00:01Z",
+  "generatedAt": "2026-12-19T12:00:01Z",
   "generator": {
     "name": "devata-snapshot-publisher",
     "version": "0.5.0",
@@ -255,26 +255,6 @@
     "sampleIntervalMinutes": 15,
     "samples": [
       {
-        "timestamp": "2026-12-19T05:00:01Z",
-        "flowsPerSecond": 225.693,
-        "dropsPerSecond": 0.017
-      },
-      {
-        "timestamp": "2026-12-19T05:15:01Z",
-        "flowsPerSecond": 227.017,
-        "dropsPerSecond": 0.024
-      },
-      {
-        "timestamp": "2026-12-19T05:30:01Z",
-        "flowsPerSecond": 225.672,
-        "dropsPerSecond": 0.028
-      },
-      {
-        "timestamp": "2026-12-19T05:45:01Z",
-        "flowsPerSecond": 227.579,
-        "dropsPerSecond": 0.031
-      },
-      {
         "timestamp": "2026-12-19T06:00:01Z",
         "flowsPerSecond": 229.169,
         "dropsPerSecond": 0.045
@@ -378,6 +358,26 @@
         "timestamp": "2026-12-19T11:00:01Z",
         "flowsPerSecond": 225.997,
         "dropsPerSecond": 0.028
+      },
+      {
+        "timestamp": "2026-12-19T11:15:01Z",
+        "flowsPerSecond": 226.683,
+        "dropsPerSecond": 0.031
+      },
+      {
+        "timestamp": "2026-12-19T11:30:01Z",
+        "flowsPerSecond": 227.952,
+        "dropsPerSecond": 0.003
+      },
+      {
+        "timestamp": "2026-12-19T11:45:01Z",
+        "flowsPerSecond": 227.045,
+        "dropsPerSecond": 0.024
+      },
+      {
+        "timestamp": "2026-12-19T12:00:01Z",
+        "flowsPerSecond": 225.317,
+        "dropsPerSecond": 0.007
       }
     ]
   },
