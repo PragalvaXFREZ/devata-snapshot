@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.5.0",
-  "generatedAt": "2026-12-22T15:00:01Z",
+  "generatedAt": "2026-12-22T16:00:03Z",
   "generator": {
     "name": "devata-snapshot-publisher",
     "version": "0.5.0",
@@ -247,7 +247,7 @@
     "deployments": 40,
     "daemonsets": 12,
     "statefulsets": 5,
-    "pods": 109
+    "pods": 108
   },
   "traffic": {
     "source": "hubble",
@@ -255,124 +255,124 @@
     "sampleIntervalMinutes": 15,
     "samples": [
       {
-        "timestamp": "2026-12-22T09:00:01Z",
-        "flowsPerSecond": 226.921,
-        "dropsPerSecond": 0.076
-      },
-      {
-        "timestamp": "2026-12-22T09:15:01Z",
-        "flowsPerSecond": 218.138,
-        "dropsPerSecond": 0.031
-      },
-      {
-        "timestamp": "2026-12-22T09:30:01Z",
-        "flowsPerSecond": 217.42,
-        "dropsPerSecond": 0.024
-      },
-      {
-        "timestamp": "2026-12-22T09:45:01Z",
-        "flowsPerSecond": 217.207,
-        "dropsPerSecond": 0.045
-      },
-      {
-        "timestamp": "2026-12-22T10:00:01Z",
-        "flowsPerSecond": 218.872,
+        "timestamp": "2026-12-22T10:00:03Z",
+        "flowsPerSecond": 218.983,
         "dropsPerSecond": 0.01
       },
       {
-        "timestamp": "2026-12-22T10:15:01Z",
-        "flowsPerSecond": 218.259,
+        "timestamp": "2026-12-22T10:15:03Z",
+        "flowsPerSecond": 217.597,
         "dropsPerSecond": 0.028
       },
       {
-        "timestamp": "2026-12-22T10:30:01Z",
-        "flowsPerSecond": 219.624,
+        "timestamp": "2026-12-22T10:30:03Z",
+        "flowsPerSecond": 219.859,
         "dropsPerSecond": 0.014
       },
       {
-        "timestamp": "2026-12-22T10:45:01Z",
-        "flowsPerSecond": 217.959,
+        "timestamp": "2026-12-22T10:45:03Z",
+        "flowsPerSecond": 217.59,
         "dropsPerSecond": 0.021
       },
       {
-        "timestamp": "2026-12-22T11:00:01Z",
-        "flowsPerSecond": 221.152,
+        "timestamp": "2026-12-22T11:00:03Z",
+        "flowsPerSecond": 221.438,
         "dropsPerSecond": 0.017
       },
       {
-        "timestamp": "2026-12-22T11:15:01Z",
-        "flowsPerSecond": 217.593,
-        "dropsPerSecond": 0.045
-      },
-      {
-        "timestamp": "2026-12-22T11:30:01Z",
-        "flowsPerSecond": 218.672,
+        "timestamp": "2026-12-22T11:15:03Z",
+        "flowsPerSecond": 217.797,
         "dropsPerSecond": 0.031
       },
       {
-        "timestamp": "2026-12-22T11:45:01Z",
-        "flowsPerSecond": 217.976,
-        "dropsPerSecond": 0.021
+        "timestamp": "2026-12-22T11:30:03Z",
+        "flowsPerSecond": 219.648,
+        "dropsPerSecond": 0.031
       },
       {
-        "timestamp": "2026-12-22T12:00:01Z",
-        "flowsPerSecond": 218.707,
+        "timestamp": "2026-12-22T11:45:03Z",
+        "flowsPerSecond": 217.993,
+        "dropsPerSecond": 0.034
+      },
+      {
+        "timestamp": "2026-12-22T12:00:03Z",
+        "flowsPerSecond": 219.524,
         "dropsPerSecond": 0.01
       },
       {
-        "timestamp": "2026-12-22T12:15:01Z",
-        "flowsPerSecond": 225.483,
+        "timestamp": "2026-12-22T12:15:03Z",
+        "flowsPerSecond": 225.641,
         "dropsPerSecond": 0.076
       },
       {
-        "timestamp": "2026-12-22T12:30:01Z",
-        "flowsPerSecond": 217.841,
+        "timestamp": "2026-12-22T12:30:03Z",
+        "flowsPerSecond": 218.152,
         "dropsPerSecond": 0.038
       },
       {
-        "timestamp": "2026-12-22T12:45:01Z",
-        "flowsPerSecond": 218.662,
+        "timestamp": "2026-12-22T12:45:03Z",
+        "flowsPerSecond": 218.307,
         "dropsPerSecond": 0.041
       },
       {
-        "timestamp": "2026-12-22T13:00:01Z",
-        "flowsPerSecond": 171.373,
+        "timestamp": "2026-12-22T13:00:03Z",
+        "flowsPerSecond": 170.289,
         "dropsPerSecond": 0.003
       },
       {
-        "timestamp": "2026-12-22T13:30:01Z",
-        "flowsPerSecond": 35.249,
-        "dropsPerSecond": 0.301
+        "timestamp": "2026-12-22T13:30:03Z",
+        "flowsPerSecond": 35.049,
+        "dropsPerSecond": 0.221
       },
       {
-        "timestamp": "2026-12-22T13:45:01Z",
-        "flowsPerSecond": 225.58,
+        "timestamp": "2026-12-22T13:45:03Z",
+        "flowsPerSecond": 225.707,
         "dropsPerSecond": 0.176
       },
       {
-        "timestamp": "2026-12-22T14:00:01Z",
-        "flowsPerSecond": 225.934,
-        "dropsPerSecond": 0.086
+        "timestamp": "2026-12-22T14:00:03Z",
+        "flowsPerSecond": 225.603,
+        "dropsPerSecond": 0.107
       },
       {
-        "timestamp": "2026-12-22T14:15:01Z",
-        "flowsPerSecond": 224.855,
+        "timestamp": "2026-12-22T14:15:03Z",
+        "flowsPerSecond": 225.059,
         "dropsPerSecond": 0.003
       },
       {
-        "timestamp": "2026-12-22T14:30:01Z",
-        "flowsPerSecond": 233.872,
+        "timestamp": "2026-12-22T14:30:03Z",
+        "flowsPerSecond": 233.534,
         "dropsPerSecond": 0.086
       },
       {
-        "timestamp": "2026-12-22T14:45:01Z",
-        "flowsPerSecond": 226.169,
+        "timestamp": "2026-12-22T14:45:03Z",
+        "flowsPerSecond": 226.252,
         "dropsPerSecond": 0.038
       },
       {
-        "timestamp": "2026-12-22T15:00:01Z",
-        "flowsPerSecond": 226.614,
+        "timestamp": "2026-12-22T15:00:03Z",
+        "flowsPerSecond": 226.069,
         "dropsPerSecond": 0.003
+      },
+      {
+        "timestamp": "2026-12-22T15:15:03Z",
+        "flowsPerSecond": 224.238,
+        "dropsPerSecond": 0.045
+      },
+      {
+        "timestamp": "2026-12-22T15:30:03Z",
+        "flowsPerSecond": 226,
+        "dropsPerSecond": 0.024
+      },
+      {
+        "timestamp": "2026-12-22T15:45:03Z",
+        "flowsPerSecond": 225.424,
+        "dropsPerSecond": 0.066
+      },
+      {
+        "timestamp": "2026-12-22T16:00:03Z",
+        "flowsPerSecond": 225.976,
+        "dropsPerSecond": 0.007
       }
     ]
   },
@@ -426,8 +426,8 @@
       "from": "artifacthub.io/packages/helm/cloudnative-pg/cloudnative-pg"
     },
     "gateway-api-crds": {
-      "url": "https://artifacthub.io/image/ff816caf-a66c-4858-9eae-edddc7876e79",
-      "from": "artifacthub.io/packages/helm/spnngl-gateway-api-crds/gateway-api-crds"
+      "url": "https://artifacthub.io/image/b819e3d0-ab7b-4a20-aac1-34a992ab54d7",
+      "from": "artifacthub.io/packages/helm/quench-gateway-api-crds/gateway-api-crds"
     },
     "loki": {
       "url": "https://artifacthub.io/image/6e0c6a8b-99fe-4ed5-a2ff-7799ba373223",
