@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.5.0",
-  "generatedAt": "2026-12-28T06:00:01Z",
+  "generatedAt": "2026-12-28T08:00:03Z",
   "generator": {
     "name": "devata-snapshot-publisher",
     "version": "0.5.0",
@@ -65,7 +65,7 @@
     {
       "name": "kps-grafana",
       "exposure": "lan-only",
-      "status": "up"
+      "status": "unknown"
     }
   ],
   "storage": {
@@ -83,7 +83,7 @@
   "apps": [
     {
       "name": "access",
-      "synced": true,
+      "synced": false,
       "healthy": true,
       "tier": "platform"
     },
@@ -101,7 +101,7 @@
     },
     {
       "name": "blackbox-exporter",
-      "synced": true,
+      "synced": false,
       "healthy": true,
       "tier": "platform"
     },
@@ -113,19 +113,19 @@
     },
     {
       "name": "cilium",
-      "synced": true,
+      "synced": false,
       "healthy": true,
       "tier": "platform"
     },
     {
       "name": "cloudflare-tunnel",
-      "synced": true,
-      "healthy": true,
+      "synced": false,
+      "healthy": false,
       "tier": "platform"
     },
     {
       "name": "cloudnative-pg",
-      "synced": true,
+      "synced": false,
       "healthy": true,
       "tier": "platform"
     },
@@ -142,7 +142,7 @@
     },
     {
       "name": "hello",
-      "synced": true,
+      "synced": false,
       "healthy": true,
       "tier": "workload"
     },
@@ -167,18 +167,18 @@
     {
       "name": "kps",
       "synced": true,
-      "healthy": true,
+      "healthy": false,
       "tier": "platform"
     },
     {
       "name": "lan-gateway",
-      "synced": true,
+      "synced": false,
       "healthy": true,
       "tier": "platform"
     },
     {
       "name": "local-path-config",
-      "synced": true,
+      "synced": false,
       "healthy": true,
       "tier": "platform"
     },
@@ -202,7 +202,7 @@
     },
     {
       "name": "nvidia-device-plugin",
-      "synced": true,
+      "synced": false,
       "healthy": true,
       "tier": "platform"
     },
@@ -214,19 +214,19 @@
     },
     {
       "name": "postgres",
-      "synced": true,
-      "healthy": true,
+      "synced": false,
+      "healthy": false,
       "tier": "platform"
     },
     {
       "name": "promtail",
-      "synced": true,
+      "synced": false,
       "healthy": true,
       "tier": "platform"
     },
     {
       "name": "sealed-secrets",
-      "synced": true,
+      "synced": false,
       "healthy": true,
       "tier": "platform"
     },
@@ -247,139 +247,7 @@
     "deployments": 40,
     "daemonsets": 12,
     "statefulsets": 5,
-    "pods": 109
-  },
-  "traffic": {
-    "source": "hubble",
-    "windowHours": 6,
-    "sampleIntervalMinutes": 15,
-    "samples": [
-      {
-        "timestamp": "2026-12-28T00:00:01Z",
-        "flowsPerSecond": 228.734,
-        "dropsPerSecond": 0.028
-      },
-      {
-        "timestamp": "2026-12-28T00:15:01Z",
-        "flowsPerSecond": 232.817,
-        "dropsPerSecond": 0.072
-      },
-      {
-        "timestamp": "2026-12-28T00:30:01Z",
-        "flowsPerSecond": 228.672,
-        "dropsPerSecond": 0.028
-      },
-      {
-        "timestamp": "2026-12-28T00:45:01Z",
-        "flowsPerSecond": 225.959,
-        "dropsPerSecond": 0.045
-      },
-      {
-        "timestamp": "2026-12-28T01:00:01Z",
-        "flowsPerSecond": 226.028,
-        "dropsPerSecond": 0.017
-      },
-      {
-        "timestamp": "2026-12-28T01:15:01Z",
-        "flowsPerSecond": 226.393,
-        "dropsPerSecond": 0.041
-      },
-      {
-        "timestamp": "2026-12-28T01:30:01Z",
-        "flowsPerSecond": 227.221,
-        "dropsPerSecond": 0.024
-      },
-      {
-        "timestamp": "2026-12-28T01:45:01Z",
-        "flowsPerSecond": 225.979,
-        "dropsPerSecond": 0.021
-      },
-      {
-        "timestamp": "2026-12-28T02:00:01Z",
-        "flowsPerSecond": 226.131,
-        "dropsPerSecond": 0.017
-      },
-      {
-        "timestamp": "2026-12-28T02:15:01Z",
-        "flowsPerSecond": 226.021,
-        "dropsPerSecond": 0.028
-      },
-      {
-        "timestamp": "2026-12-28T02:30:01Z",
-        "flowsPerSecond": 228.245,
-        "dropsPerSecond": 0.024
-      },
-      {
-        "timestamp": "2026-12-28T02:45:01Z",
-        "flowsPerSecond": 225.428,
-        "dropsPerSecond": 0.028
-      },
-      {
-        "timestamp": "2026-12-28T03:00:01Z",
-        "flowsPerSecond": 226.776,
-        "dropsPerSecond": 0.007
-      },
-      {
-        "timestamp": "2026-12-28T03:15:01Z",
-        "flowsPerSecond": 226.845,
-        "dropsPerSecond": 0.031
-      },
-      {
-        "timestamp": "2026-12-28T03:30:01Z",
-        "flowsPerSecond": 235.476,
-        "dropsPerSecond": 0.066
-      },
-      {
-        "timestamp": "2026-12-28T03:45:01Z",
-        "flowsPerSecond": 224.686,
-        "dropsPerSecond": 0.021
-      },
-      {
-        "timestamp": "2026-12-28T04:00:01Z",
-        "flowsPerSecond": 227.041,
-        "dropsPerSecond": 0
-      },
-      {
-        "timestamp": "2026-12-28T04:15:01Z",
-        "flowsPerSecond": 226.566,
-        "dropsPerSecond": 0.031
-      },
-      {
-        "timestamp": "2026-12-28T04:30:01Z",
-        "flowsPerSecond": 227.424,
-        "dropsPerSecond": 0.017
-      },
-      {
-        "timestamp": "2026-12-28T04:45:01Z",
-        "flowsPerSecond": 230.159,
-        "dropsPerSecond": 0.031
-      },
-      {
-        "timestamp": "2026-12-28T05:00:01Z",
-        "flowsPerSecond": 228.521,
-        "dropsPerSecond": 0.01
-      },
-      {
-        "timestamp": "2026-12-28T05:15:01Z",
-        "flowsPerSecond": 227.514,
-        "dropsPerSecond": 0.028
-      },
-      {
-        "timestamp": "2026-12-28T05:30:01Z",
-        "flowsPerSecond": 253.366,
-        "dropsPerSecond": 0.028
-      },
-      {
-        "timestamp": "2026-12-28T05:45:01Z",
-        "flowsPerSecond": 172.949,
-        "dropsPerSecond": 0.007
-      },
-      {
-        "timestamp": "2026-12-28T06:00:01Z",
-        "flowsPerSecond": 222.224,
-        "dropsPerSecond": 0.19
-      }
-    ]
+    "pods": 111
   },
   "logos": {
     "Argo CD app-of-apps": {
